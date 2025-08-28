@@ -1,0 +1,39 @@
+.expense-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.expense-form input,
+.expense-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-expense-btn, .view-balances-btn {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: navy;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.add-expense-btn:hover, .view-balances-btn:hover {
+  background: darkblue;
+}
+
+.expense-list {
+  margin-top: 20px;
+}
