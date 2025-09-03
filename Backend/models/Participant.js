@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const participantSchema = new mongoose.Schema(
   {
-    name: {
+    kittyName: {
       type: String,
       required: true,
       trim: true,
@@ -11,6 +11,14 @@ const participantSchema = new mongoose.Schema(
       type: String,
       trim: true,
       lowercase: true,
+    },
+    currency: {
+      type: String,
+      default: "INR",
+    },
+    participants: {
+      type: [String],  
+      required: true,
     },
   },
   { timestamps: true }

@@ -12,16 +12,19 @@ const expenseSchema = new mongoose.Schema(
       required: true,
     },
     paidBy: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "Participant", // relation with participant
+      type: String,
       required: true,
     },
-    participants: [
-      {
-        type: mongoose.Schema.Types.ObjectId,
-        ref: "Participant",
-      },
-    ],
+    splitType: {
+      type: String,
+      enum: ["equal", "custom"],
+      default: "equal",
+    },
+    kittyId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Participant",   
+      required: true,
+    },
   },
   { timestamps: true }
 );
